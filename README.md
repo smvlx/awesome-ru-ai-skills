@@ -26,6 +26,7 @@
 | ☁️ [yandex-cloud](./skills/yandex-cloud/) | Инфраструктура Яндекс Облака (yc CLI) | CC · OC | [@smvlx](https://github.com/smvlx) |
 | 📊 [yandex-metrika](./skills/yandex-metrika/) | Яндекс Метрика — веб-аналитика | CC · OC | [@smvlx](https://github.com/smvlx) |
 | 🛒 [marketplace-ru](./skills/marketplace-ru/) | Ozon, Wildberries, Яндекс Маркет — заказы, цены, остатки | CC · OC | [@smvlx](https://github.com/smvlx) |
+| 🛍️ [ozon-wildberries-skills](https://github.com/mpdata-dev/ozon-wildberries-skills) | Ozon и Wildberries: цены конкурентов, место в поиске, жалобы из отзывов | CC · Codex · Cursor | [@mpdata-dev](https://github.com/mpdata-dev) |
 | _bitrix24_ | _Bitrix24 CRM API_ | — | _открыто для PR_ |
 | _amocrm_ | _amoCRM / Kommo API_ | — | _открыто для PR_ |
 
